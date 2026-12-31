@@ -16,5 +16,5 @@ jobs:
         run: |
           rm -rf .git/objects/pack
           cat part.* > SheIsStillLooking-Setup.exe && rm part.*
-          echo "975ccbe346e04e7e4eec196713a72d3e79334851e9c52e9ecd51bd6c5df5238b  SheIsStillLooking-Setup.exe" | sha256sum -c
-          gh release create v1.0.0 SheIsStillLooking-Setup.exe --repo "$GITHUB_REPOSITORY" --target main --latest --title "She Is Still Looking 1.0.0" --notes "Windows 10 and 11 (64-bit). Download SheIsStillLooking-Setup.exe and open it. You need a key to play."
+          echo "40e90e5a9e1487e62b470f1ebf80acfa45487390bee0fa4565b784670ef83a9d  SheIsStillLooking-Setup.exe" | sha256sum -c
+          gh release create v1.0.1 SheIsStillLooking-Setup.exe --repo "$GITHUB_REPOSITORY" --target main --latest --title "She Is Still Looking 1.0.1" --notes "Windows 10 and 11 (64-bit). Download SheIsStillLooking-Setup.exe and open it. You need a key to play. New: when you hide, you can see both sides of the room."
