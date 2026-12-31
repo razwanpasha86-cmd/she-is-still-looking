@@ -16,5 +16,5 @@ jobs:
         run: |
           rm -rf .git/objects/pack
           cat part.* > SheIsStillLooking-Setup.exe && rm part.*
-          echo "40e90e5a9e1487e62b470f1ebf80acfa45487390bee0fa4565b784670ef83a9d  SheIsStillLooking-Setup.exe" | sha256sum -c
-          gh release create v1.0.1 SheIsStillLooking-Setup.exe --repo "$GITHUB_REPOSITORY" --target main --latest --title "She Is Still Looking 1.0.1" --notes "Windows 10 and 11 (64-bit). Download SheIsStillLooking-Setup.exe and open it. You need a key to play. New: when you hide, you can see both sides of the room."
+          echo "ba7932e8894ae4448f2cbcb042ab1674f1ca55810149a716b96ea0add174c847  SheIsStillLooking-Setup.exe" | sha256sum -c
+          gh release create v1.0.2 SheIsStillLooking-Setup.exe --repo "$GITHUB_REPOSITORY" --target main --latest --title "She Is Still Looking 1.0.2" --notes "Windows 10 and 11 (64-bit). Download SheIsStillLooking-Setup.exe and open it. You need a key to play. New: Mother can catch you 5 times on Normal, every picture in the house is different, and the torch needs batteries that you find."
