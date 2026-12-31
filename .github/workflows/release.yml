@@ -1,0 +1,20 @@
+name: Publish the game file
+on:
+  push:
+    branches: [game-file]
+    paths: [go.txt]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the file, check it and make the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf .git/objects/pack
+          cat part.* > SheIsStillLooking-Setup.exe && rm part.*
+          echo "975ccbe346e04e7e4eec196713a72d3e79334851e9c52e9ecd51bd6c5df5238b  SheIsStillLooking-Setup.exe" | sha256sum -c
+          gh release create v1.0.0 SheIsStillLooking-Setup.exe --repo "$GITHUB_REPOSITORY" --target main --latest --title "She Is Still Looking 1.0.0" --notes "Windows 10 and 11 (64-bit). Download SheIsStillLooking-Setup.exe and open it. You need a key to play."
